@@ -1514,4 +1514,4 @@ export const decks: Deck[] = [
   }
 ]
 
-export const lastSynced = '2026-12-01T07:58:57.049Z'
+export const lastSynced = '2026-12-02T09:36:06.043Z'
